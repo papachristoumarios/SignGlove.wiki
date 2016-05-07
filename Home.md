@@ -1,1 +1,1 @@
-Welcome to the presfhmmy-hackathon wiki!
+Welcome to the SignGlove wiki!
